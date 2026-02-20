@@ -1,0 +1,371 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Banner Section End*/
+
+.container {
+    background-color: rgba(229, 84, 115, 0.1);
+    width: 100%;
+    /* width: 1920px; */
+    height: 850px;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+
+}
+
+.image-section {
+    width: 635px;
+    height: 800px;
+    margin-right: 240px;
+    margin-bottom: 0px;
+    margin-top: 50px;
+}
+
+
+.text-section {
+    margin-left: 240px;
+    margin-top: 197px;
+
+}
+
+h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    margin-bottom: 32px;
+    width: 708px;
+}
+
+p {
+    font-size: 1rem;
+    /* line-height: 30px; */
+    width: 634px;
+    color: rgba(39, 39, 39, 0.6);
+    margin-bottom: 32px;
+}
+
+.btn {
+    background-color: rgba(229, 84, 115, 1);
+    width: 177px;
+    height: 64px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+
+}
+
+/* Banner Section End*/
+
+.featured-section {
+  padding: 80px  240px;
+  background: #ffffff;
+  padding-bottom: 128px;
+}
+
+#title{
+    font-size: 40px;
+    font-family: "lato";
+    text-align: center;
+    justify-content: center;
+    color: rgba(39, 39, 39, 1);
+}
+
+#sub-title{
+    font-size: 18px;
+    /* justify-content: center; */
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    padding-top: 24px;
+    color: rgba(39, 39, 39, 0.6);
+    margin-bottom: 48px;
+
+}
+
+.card-1{
+    width:464px;
+    height: 538px;
+    border-radius: 50% 50% 0 0 ;
+    background-color:rgba(167, 33, 98, 0.15);
+    align-items: center;
+    padding-top: 110px;
+    padding-left:76px ;
+    padding-right: 76px;
+}
+
+.card-2{
+    width:464px;
+    height: 538px;
+    border-radius: 50% 50% 0 0 ;
+    background-color:rgba(5, 151, 160, 0.15);
+    align-items: center;
+    padding-top: 117px;
+    padding-left:47px ;
+    padding-right: 47px;
+    padding-bottom: 51px;
+}
+.card-3{
+    width:464px;
+    height: 538px;
+    border-radius: 50% 50% 0 0 ;
+    background-color:rgba(71, 125, 17, 0.15);
+    align-items: center;
+    padding-top: 67px;
+    padding-left:75px ;
+    padding-right: 75px;
+}
+
+
+.img{
+    width: 310px;
+    height: 428px;
+}
+
+.card-3>img{
+    width: 314px;
+    height: 471px;
+}
+
+.card-2>img{
+    width:370px ;
+    height:370px ;
+}
+
+
+.card-1 h4{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 32px;
+}
+.card-2 h4{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 80px;
+}
+.card-3 h4{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 32px;
+}
+
+.container-parent{
+    display: flex;
+    gap: 24px;
+}
+
+.i-container{
+    width: 1440px;
+    height: 320px;
+    background-color: rgba(39, 39, 39, 0.05);
+    justify-content: center;
+    margin-left: 240px;
+    flex-direction: row;
+    border-radius: 10px;
+    margin-bottom: 126px;
+    display: flex;
+    gap:8px;
+
+}
+
+.child{
+    text-align: center;
+    padding-top: 86px;
+    padding-right: 86px;
+}
+
+.child>p{
+    width: 372px;
+    font-size: 16x;
+    margin-top: 24px;
+}
+
+.discount-sec{
+    width: 100%;
+    height: 620px;
+    background-color: rgba(229, 84, 115, 0.05);
+}
+
+.conten{
+    display: flex;
+    padding-top: 100px;
+    padding-left: 395px ;
+    gap: 186px;
+}
+
+.title-dis{
+    align-content: center;
+}
+
+.title-dis h2{
+    font-size: 40px;
+    width: 537px;
+    font-family: "lato";
+    margin-bottom: 18px;
+}
+.title-dis p{
+    font-size: 18px;
+    width: 537px;
+    text-align: center;
+}
+
+.flower{
+    width: 318px;
+    height: 420px;
+    
+}
+
+button{
+    width: 140px;
+    height:55px
+}
+.btn-i{
+    align-items: center;
+    margin-left: 200px;
+    background-color: rgba(229, 84, 115, 1);
+    width: 177px;
+    height: 64px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    
+}
+
+.img-section{
+    padding-top: 110px;
+}
+
+.img-container{
+    display: flex;
+    padding-left:240px ;
+    padding-right:240px ;
+    gap: 24px;
+    padding-bottom: 128px;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+.newsletter{
+    width:80%;
+    height:449px;
+    margin:60px auto;
+    background-color: #ffffff;
+    background-size:cover;
+    background-image: url("../Asset/imgaes/Rectangle\ 9.png");
+    border-radius:10px;
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* light overlay */
+.newsletter::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border-radius:10px;
+    z-index:1;
+}
+
+.newsletter-content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.newsletter h2{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.newsletter p{
+    margin-bottom:25px;
+    color:#666;
+}
+
+.subscribe-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.subscribe-box input{
+    width:300px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+    background:#d6d6d6;
+}
+
+.subscribe-box button{
+    padding:12px 25px;
+    border:none;
+    border-radius:5px;
+    background:#ff5c8d;
+    color:white;
+    cursor:pointer;
+}
+
+.bg-color{
+    background-color: black;
+    padding-top: 128px;
+    padding-bottom:150px;
+    height:449px;
+
+}
+
+.log-color{
+    color: white;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 48px;
+    padding-bottom:auto;
+
+}
+
+span{
+    color: #E55473;
+}
+
+.text-align{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    color: whitesmoke;
+    padding-bottom:auto;
+}
+.text-align-p{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    color: rgba(255, 255, 255, 0.4);
+    padding-bottom:auto;
+}
+
+
+
+
+
+
+
